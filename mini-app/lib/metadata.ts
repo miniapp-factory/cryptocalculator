@@ -1,3 +1,3 @@
-export const title = "Mini App Factory App";
-export const description = "This app was created by the Mini App Factory!";
+export const title = "Token Profit/Loss Calculator";
+export const description = "Calculate the profit or loss of your token investments.";
 export const url = process.env.NEXT_PUBLIC_URL;
